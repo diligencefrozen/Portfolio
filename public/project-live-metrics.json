@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-04T20:25:15.358Z",
+  "fetchedAt": "2026-12-05T06:28:30.549Z",
   "projects": {
     "dcinside-gallery-blocker": {
       "chromeWebStore": {
@@ -122,10 +122,10 @@
         "status": "ok",
         "repo": "diligencefrozen/DCinside-Gallery-Blocker",
         "sourceUrl": "https://github.com/diligencefrozen/DCinside-Gallery-Blocker",
-        "commitCount": 764,
-        "latestCommitAt": "2026-11-25T12:24:32Z",
-        "latestCommitMessage": "Reduce repeated work in list filtering, block statistics, and read history",
-        "latestCommitUrl": "https://github.com/diligencefrozen/DCinside-Gallery-Blocker/commit/33ad3c4109a35b68e19c701c334d020a1e48cefa"
+        "commitCount": 766,
+        "latestCommitAt": "2026-12-05T05:58:23Z",
+        "latestCommitMessage": "Set the extension version to 7.3.53.2026",
+        "latestCommitUrl": "https://github.com/diligencefrozen/DCinside-Gallery-Blocker/commit/243e536f5c79263797bf58fcf0b34ef02bcd917b"
       }
     }
   }
