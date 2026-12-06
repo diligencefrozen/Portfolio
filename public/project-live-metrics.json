@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-06T06:14:56.280Z",
+  "fetchedAt": "2026-12-06T19:57:45.798Z",
   "projects": {
     "dcinside-gallery-blocker": {
       "chromeWebStore": {
@@ -10,7 +10,7 @@
         "subcategory": "도구",
         "userCount": 1000,
         "rating": 4.6,
-        "ratingCount": 34,
+        "ratingCount": 33,
         "reviews": [
           {
             "author": "yuuri",
