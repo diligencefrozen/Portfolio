@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-07T06:43:26.958Z",
+  "fetchedAt": "2026-12-08T01:27:35.943Z",
   "projects": {
     "dcinside-gallery-blocker": {
       "chromeWebStore": {
@@ -10,7 +10,7 @@
         "subcategory": "도구",
         "userCount": 1000,
         "rating": 4.6,
-        "ratingCount": 33,
+        "ratingCount": 34,
         "reviews": [
           {
             "author": "yuuri",
@@ -122,10 +122,10 @@
         "status": "ok",
         "repo": "diligencefrozen/DCinside-Gallery-Blocker",
         "sourceUrl": "https://github.com/diligencefrozen/DCinside-Gallery-Blocker",
-        "commitCount": 766,
-        "latestCommitAt": "2026-12-05T05:58:23Z",
-        "latestCommitMessage": "Set the extension version to 7.3.53.2026",
-        "latestCommitUrl": "https://github.com/diligencefrozen/DCinside-Gallery-Blocker/commit/243e536f5c79263797bf58fcf0b34ef02bcd917b"
+        "commitCount": 767,
+        "latestCommitAt": "2026-12-07T12:52:13Z",
+        "latestCommitMessage": "fix: recursive reply blocking (v7.3.54.2026)",
+        "latestCommitUrl": "https://github.com/diligencefrozen/DCinside-Gallery-Blocker/commit/06575e4d77dc3485ced910c275ea5736e55b1085"
       }
     }
   }
