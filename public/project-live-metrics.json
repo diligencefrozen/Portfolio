@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-09T20:06:16.621Z",
+  "fetchedAt": "2026-12-10T13:25:08.383Z",
   "projects": {
     "dcinside-gallery-blocker": {
       "chromeWebStore": {
@@ -122,10 +122,10 @@
         "status": "ok",
         "repo": "diligencefrozen/DCinside-Gallery-Blocker",
         "sourceUrl": "https://github.com/diligencefrozen/DCinside-Gallery-Blocker",
-        "commitCount": 767,
-        "latestCommitAt": "2026-12-07T12:52:13Z",
-        "latestCommitMessage": "fix: recursive reply blocking (v7.3.54.2026)",
-        "latestCommitUrl": "https://github.com/diligencefrozen/DCinside-Gallery-Blocker/commit/06575e4d77dc3485ced910c275ea5736e55b1085"
+        "commitCount": 771,
+        "latestCommitAt": "2026-12-10T12:10:58Z",
+        "latestCommitMessage": "feat: introduce Preview Lite and overhaul page preview experience (v7.3.57.2026)",
+        "latestCommitUrl": "https://github.com/diligencefrozen/DCinside-Gallery-Blocker/commit/4f66e894cb17f42d618032f33406df7c241b8b55"
       }
     }
   }
