@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-12T21:42:48.949Z",
+  "fetchedAt": "2026-12-13T12:01:35.998Z",
   "projects": {
     "dcinside-gallery-blocker": {
       "chromeWebStore": {
@@ -122,10 +122,10 @@
         "status": "ok",
         "repo": "diligencefrozen/DCinside-Gallery-Blocker",
         "sourceUrl": "https://github.com/diligencefrozen/DCinside-Gallery-Blocker",
-        "commitCount": 771,
-        "latestCommitAt": "2026-12-10T12:10:58Z",
-        "latestCommitMessage": "feat: introduce Preview Lite and overhaul page preview experience (v7.3.57.2026)",
-        "latestCommitUrl": "https://github.com/diligencefrozen/DCinside-Gallery-Blocker/commit/4f66e894cb17f42d618032f33406df7c241b8b55"
+        "commitCount": 819,
+        "latestCommitAt": "2026-12-13T05:58:53Z",
+        "latestCommitMessage": "ui: 팝업 미리보기 라이트 설명의 끝 두 문장 삭제",
+        "latestCommitUrl": "https://github.com/diligencefrozen/DCinside-Gallery-Blocker/commit/fab7337736eb864a76623653bd056edf6fa76323"
       }
     }
   }
