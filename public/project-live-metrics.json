@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-16T05:38:42.480Z",
+  "fetchedAt": "2026-12-16T16:47:26.676Z",
   "projects": {
     "dcinside-gallery-blocker": {
       "chromeWebStore": {
@@ -122,10 +122,10 @@
         "status": "ok",
         "repo": "diligencefrozen/DCinside-Gallery-Blocker",
         "sourceUrl": "https://github.com/diligencefrozen/DCinside-Gallery-Blocker",
-        "commitCount": 820,
-        "latestCommitAt": "2026-12-15T05:42:02Z",
-        "latestCommitMessage": "자동 새로고침 기능 버그 수정",
-        "latestCommitUrl": "https://github.com/diligencefrozen/DCinside-Gallery-Blocker/commit/356b0f304d3f2a19f0e60533e7ed471989c2a554"
+        "commitCount": 861,
+        "latestCommitAt": "2026-12-16T15:02:42Z",
+        "latestCommitMessage": "fix(preview): keep photo numbers visible and count lazy animations in both previews",
+        "latestCommitUrl": "https://github.com/diligencefrozen/DCinside-Gallery-Blocker/commit/dd510a074c39927d960fd72f9102796ab2f7cc62"
       }
     }
   }
