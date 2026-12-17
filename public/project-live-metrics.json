@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-17T04:56:14.156Z",
+  "fetchedAt": "2026-12-17T12:31:48.518Z",
   "projects": {
     "dcinside-gallery-blocker": {
       "chromeWebStore": {
@@ -122,10 +122,10 @@
         "status": "ok",
         "repo": "diligencefrozen/DCinside-Gallery-Blocker",
         "sourceUrl": "https://github.com/diligencefrozen/DCinside-Gallery-Blocker",
-        "commitCount": 861,
-        "latestCommitAt": "2026-12-16T15:02:42Z",
-        "latestCommitMessage": "fix(preview): keep photo numbers visible and count lazy animations in both previews",
-        "latestCommitUrl": "https://github.com/diligencefrozen/DCinside-Gallery-Blocker/commit/dd510a074c39927d960fd72f9102796ab2f7cc62"
+        "commitCount": 863,
+        "latestCommitAt": "2026-12-17T08:37:13Z",
+        "latestCommitMessage": "fix: integrate preview quick menu into the footer",
+        "latestCommitUrl": "https://github.com/diligencefrozen/DCinside-Gallery-Blocker/commit/90040de7f5cc6d9d8ebe18dece79adec6a9d285d"
       }
     }
   }
