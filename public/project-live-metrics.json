@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-30T05:19:57.259Z",
+  "fetchedAt": "2026-12-30T13:46:58.554Z",
   "projects": {
     "dcinside-gallery-blocker": {
       "chromeWebStore": {
@@ -122,10 +122,10 @@
         "status": "ok",
         "repo": "diligencefrozen/DCinside-Gallery-Blocker",
         "sourceUrl": "https://github.com/diligencefrozen/DCinside-Gallery-Blocker",
-        "commitCount": 866,
-        "latestCommitAt": "2026-12-21T02:36:13Z",
-        "latestCommitMessage": "미리보기 댓글갱신 버그 수정",
-        "latestCommitUrl": "https://github.com/diligencefrozen/DCinside-Gallery-Blocker/commit/0081e88013e1577f297b5adc965f7dda93572dee"
+        "commitCount": 869,
+        "latestCommitAt": "2026-12-30T07:49:06Z",
+        "latestCommitMessage": "feat(ui): refine glass styling and improve settings and previews",
+        "latestCommitUrl": "https://github.com/diligencefrozen/DCinside-Gallery-Blocker/commit/c3767773440fe96e9de192d7de9fa556399851fe"
       }
     }
   }
