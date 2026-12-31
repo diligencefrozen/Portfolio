@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-31T05:22:13.368Z",
+  "fetchedAt": "2026-12-31T13:58:56.391Z",
   "projects": {
     "dcinside-gallery-blocker": {
       "chromeWebStore": {
@@ -122,10 +122,10 @@
         "status": "ok",
         "repo": "diligencefrozen/DCinside-Gallery-Blocker",
         "sourceUrl": "https://github.com/diligencefrozen/DCinside-Gallery-Blocker",
-        "commitCount": 869,
-        "latestCommitAt": "2026-12-30T07:49:06Z",
-        "latestCommitMessage": "feat(ui): refine glass styling and improve settings and previews",
-        "latestCommitUrl": "https://github.com/diligencefrozen/DCinside-Gallery-Blocker/commit/c3767773440fe96e9de192d7de9fa556399851fe"
+        "commitCount": 877,
+        "latestCommitAt": "2026-12-31T10:29:05Z",
+        "latestCommitMessage": "Create release-7.3.65.2027.md",
+        "latestCommitUrl": "https://github.com/diligencefrozen/DCinside-Gallery-Blocker/commit/29a17e464ac76b9968ca946563908c1061505e01"
       }
     }
   }
