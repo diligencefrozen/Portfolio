@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-31T23:13:50.242Z",
+  "fetchedAt": "2027-01-01T05:43:55.245Z",
   "projects": {
     "dcinside-gallery-blocker": {
       "chromeWebStore": {
@@ -122,10 +122,10 @@
         "status": "ok",
         "repo": "diligencefrozen/DCinside-Gallery-Blocker",
         "sourceUrl": "https://github.com/diligencefrozen/DCinside-Gallery-Blocker",
-        "commitCount": 877,
-        "latestCommitAt": "2026-12-31T10:29:05Z",
-        "latestCommitMessage": "Create release-7.3.65.2027.md",
-        "latestCommitUrl": "https://github.com/diligencefrozen/DCinside-Gallery-Blocker/commit/29a17e464ac76b9968ca946563908c1061505e01"
+        "commitCount": 878,
+        "latestCommitAt": "2027-01-01T03:35:33Z",
+        "latestCommitMessage": "feat(ui): add full-window holiday greetings for 7.3.66.2027",
+        "latestCommitUrl": "https://github.com/diligencefrozen/DCinside-Gallery-Blocker/commit/e5c55df3b3ed88e7ebaa3342299eb7ad1c85e4f0"
       }
     }
   }
